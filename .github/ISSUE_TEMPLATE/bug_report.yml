@@ -1,0 +1,37 @@
+name: Bug Report
+description: Report a bug, regression, build failure, or hardware mismatch
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Command or firmware sketch used
+        2. Input file / hardware setup
+        3. Observed output or error
+    validations:
+      required: true
+  - type: dropdown
+    id: env
+    attributes:
+      label: Environment
+      options:
+        - Software / CLI / Browser
+        - Simulation / Unit Tests
+        - Physical Hardware (ESP32 / STM32 / RPi / CNC)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: OS, Python/Compiler Version, or Board Revision
+      placeholder: "e.g., Windows 11, Python 3.13, ESP32-S3 DevKitC"
